@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Hipervínculos y Variables CSS</title>
+    <style>
+        :root {
+            --color-principal: #4a90e2;
+        }
+        h1 {
+            color: var(--color-principal);
+        }
+        a {
+            color: var(--color-principal);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+<h1>Mi Página Favorita</h1>
+<p>
+    Aquí puedes visitar algunos sitios interesantes:
+    <a href="https://www.google.com" target="_blank">Google</a>,
+    <a href="https://www.wikipedia.org" target="_blank">Wikipedia</a>,
+    <a href="https://www.youtube.com" target="_blank">YouTube</a>.
+</p>
+</body>
+</html>
